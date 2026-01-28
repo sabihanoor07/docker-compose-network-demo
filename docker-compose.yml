@@ -1,0 +1,8 @@
+services:
+  backend:
+    image: nginx
+
+  frontend:
+    image: curlimages/curl
+    command: sleep 3600
+
